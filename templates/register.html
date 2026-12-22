@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Коворкинг — Регистрация</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="/static/images/logo.jpg" alt="Логотип" width="30" height="30">
+            КОВОРКИНГ
+        </div>
+        <nav>
+            <a href="/login">Вход</a>
+            <a href="/register" class="primary">Регистрация</a>
+        </nav>
+    </header>
+    <main>
+        <div class="form-card">
+            <h1>Регистрация</h1>
+            <form method="POST" action="/register">
+                <div class="form-group">
+                    <label>Имя</label>
+                    <input type="text" name="name" required placeholder="Ваше имя">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="email" required placeholder="example@mail.ru">
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <input type="password" name="password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn-submit">Создать аккаунт</button>
+            </form>
+            <div class="form-footer">
+                Уже есть аккаунт? <a href="/login">Войти</a>
+            </div>
+        </div>
+    </main>
+    <footer>© 2026 Коворкинг. Курсовой проект.</footer>
+</body>
+</html>
